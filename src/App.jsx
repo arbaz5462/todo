@@ -1,5 +1,5 @@
 import { Header } from "./components/Header"
-import { Tabs } from "./components/tabs"
+import { Tabs } from "./components/Tabs"
 import { TodoList } from "./components/TodoList"
 import {TodoInput} from  "./components/TodoInput"
 import './index.css'
